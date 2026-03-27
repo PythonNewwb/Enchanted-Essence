@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enchanted Essence | Official Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.35);
+            --glass-border: rgba(255, 255, 255, 0.6);
+            --accent-brown: #5d4037;
+            --soft-gold: #f9d71c; 
+            --dark-gold: #e6c200;
+        }
+
+        * { box-sizing: border-box; }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            background: #fff;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 10px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .nav-logo-img {
+            height: 50px;
+            width: auto;
+            display: block;
+        }
+
+        .nav-links { display: flex; gap: 30px; }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--accent-brown);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .hero-container {
+            /* MATCHING YOUR FILENAME: bg.png */
+            background: url('bg.png') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 20px;
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(25px) saturate(160%);
+            border: 2px solid var(--glass-border);
+            border-radius: 50px;
+            padding: 60px;
+            max-width: 1100px;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 50px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+        }
+
+        .product-image { flex: 1; text-align: center; }
+
+        .product-image img {
+            max-width: 100%;
+            max-height: 500px;
+            -webkit-mask-image: radial-gradient(circle, black 70%, rgba(0,0,0,0) 98%);
+            mask-image: radial-gradient(circle, black 70%, rgba(0,0,0,0) 98%);
+            filter: drop-shadow(0 25px 35px rgba(0,0,0,0.15));
+        }
+
+        .content { flex: 1.3; }
+
+        .logo-img { max-width: 300px; width: 100%; margin-bottom: 15px; }
+
+        .price-tag {
+            font-size: 2.2rem;
+            color: var(--accent-brown);
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .description {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: #444;
+        }
+
+        .button-group { display: flex; gap: 15px; flex-wrap: wrap; }
+
+        .btn {
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            text-align: center;
+            border: none;
+        }
+
+        .btn-main {
+            background: var(--soft-gold);
+            color: var(--accent-brown);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--soft-gold);
+            color: var(--accent-brown);
+        }
+
+        .ceo-badge {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .ceo-name { font-family: 'Playfair Display', serif; font-size: 1.4rem; margin: 0; color: var(--accent-brown); }
+
+        .ceo-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: #a1887f; }
+
+        @media (max-width: 992px) {
+            nav { padding: 15px 20px; }
+            .nav-links { display: none; }
+            .glass-card { flex-direction: column; text-align: center; padding: 40px; }
+            .button-group { justify-content: center; }
+            .logo-img { margin: 0 auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">
+            <img src="logo.png" alt="Logo" class="nav-logo-img">
+        </a>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero-container">
+        <div class="glass-card">
+            
+            <div class="product-image">
+                <img src="product.png" alt="Sunflower Serum">
+            </div>
+
+            <div class="content">
+                <img src="logo.png" alt="Enchanted Essence" class="logo-img">
+                
+                <span class="price-tag">₱499.00</span> 
+                <p class="description">
+                    Expertly formulated for a <strong>Velvet Smooth</strong> finish. This Sunflower Serum 
+                    deeply hydrates while providing SPF-level UV protection. Dermatologist-tested 
+                    for all skin types.
+                </p>
+
+                <div class="button-group">
+                    <a href="#" class="btn btn-main">Add to Cart</a>
+                    <a href="#" class="btn btn-outline">Buy Now</a>
+                </div>
+
+                <div class="ceo-badge">
+                    <p class="ceo-name">Shiloh Hilada</p>
+                    <p class="ceo-title">CEO • Dermatologist</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
